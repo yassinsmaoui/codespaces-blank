@@ -1,0 +1,86 @@
+{
+  "الداخلة-وادي الذهب": {
+    "nom_fr": "Dakhla-Oued Ed-Dahab",
+    "pop": 16690,
+    "men": 6532,
+    "dou": 30,
+    "pct": 0.1
+  },
+  "الدار البيضاء-سطات": {
+    "nom_fr": "Casablanca-Settat",
+    "pop": 2045890,
+    "men": 466310,
+    "dou": 3475,
+    "pct": 15.1
+  },
+  "الرباط-سلا-القنيطرة": {
+    "nom_fr": "Rabat-Salé-Kénitra",
+    "pop": 1496368,
+    "men": 316808,
+    "dou": 2125,
+    "pct": 11.0
+  },
+  "الشرقية": {
+    "nom_fr": "Oriental",
+    "pop": 777608,
+    "men": 184683,
+    "dou": 2121,
+    "pct": 5.7
+  },
+  "العيون الساقية الحمراء": {
+    "nom_fr": "Laâyoune-Sakia El Hamra",
+    "pop": 11288,
+    "men": 3836,
+    "dou": 29,
+    "pct": 0.1
+  },
+  "بني ملال-خنيفرة": {
+    "nom_fr": "Béni Mellal-Khénifra",
+    "pop": 1235741,
+    "men": 277894,
+    "dou": 2485,
+    "pct": 9.1
+  },
+  "درعة تافيلالت": {
+    "nom_fr": "Drâa-Tafilalet",
+    "pop": 1035265,
+    "men": 197868,
+    "dou": 2273,
+    "pct": 7.6
+  },
+  "سوس-ماسة": {
+    "nom_fr": "Souss-Massa",
+    "pop": 1196727,
+    "men": 308262,
+    "dou": 5470,
+    "pct": 8.8
+  },
+  "طنجة تطوان الحسيمة": {
+    "nom_fr": "Tanger-Tétouan-Al Hoceima",
+    "pop": 1382463,
+    "men": 320093,
+    "dou": 3017,
+    "pct": 10.2
+  },
+  "فاس-مكناس": {
+    "nom_fr": "Fès-Meknès",
+    "pop": 1604546,
+    "men": 379908,
+    "dou": 4246,
+    "pct": 11.8
+  },
+  "كلميم وادي نون": {
+    "nom_fr": "Guelmim-Oued Noun",
+    "pop": 119158,
+    "men": 30985,
+    "dou": 1387,
+    "pct": 0.9
+  },
+  "مراكش-أسفي": {
+    "nom_fr": "Marrakech-Safi",
+    "pop": 2629485,
+    "men": 604267,
+    "dou": 6531,
+    "pct": 19.4
+  }
+}

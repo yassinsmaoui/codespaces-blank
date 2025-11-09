@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="https://unpkg.com/d3@5.6.0/dist/d3.min.js"></script>
+    <script src="https://unpkg.com/topojson@3.0.2/dist/topojson.min.js"></script>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f5f5f5;
+      }
+      .region {
+        fill: #8B4513;
+        opacity: 0.88;
+        stroke: #fff;
+        stroke-width: 1px;
+        cursor: pointer;
+        transition: opacity 0.3s;
+      }
+      .region:hover {
+        opacity: 0.5;
+        fill: #D2691E;
+      }
+      .container {
+        position: absolute;
+        left: 50%;
+        margin-top: 20px;
+        transform: translate(-50%, 0);
+      }
+      .info-box {
+        position: absolute;
+        top: 30px;
+        right: 30px;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        min-width: 320px;
+        max-width: 380px;
+        border: 2px solid #8B4513;
+      }
+      .info-box h2 {
+        margin: 0 0 8px 0;
+        color: #8B4513;
+        font-size: 22px;
+        border-bottom: 2px solid #8B4513;
+        padding-bottom: 8px;
+      }
+      .info-box .stat {
+        margin: 8px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 12px;
+        background: #f9f9f9;
+        border-radius: 6px;
+        border-left: 3px solid #8B4513;
+      }
+      .info-box .stat label {
+        font-weight: 600;
+        color: #555;
+        font-size: 14px;
+      }
+      .info-box .stat value {
+        color: #8B4513;
+        font-weight: bold;
+        font-size: 15px;
+      }
+      .title {
+        text-align: center;
+        color: #8B4513;
+        font-size: 24px;
+        margin: 20px 0;
+        font-weight: bold;
+      }
+      .subtitle {
+        text-align: center;
+        color: #666;
+        font-size: 14px;
+        margin-bottom: 20px;
+      }
+    </style>
+
+    <title>Carte des Régions du Maroc - Recensement 2024</title>
+  </head>
+  <body>
+    <div class="title">Carte Interactive des Régions du Maroc</div>
+    <div class="subtitle">Données du Recensement Général de la Population et de l'Habitat 2024</div>
+    <div class="info-box" id="info-box">
+      <h2>Informations</h2>
+      <p style="color: #999; font-style: italic;">Survolez une région pour voir les détails</p>
+    </div>
+    <div class="container">
+      <svg></svg>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
